@@ -1,0 +1,1 @@
+python deploy_real_go2_normal.py enp0s31f6 go2_normal.yaml
