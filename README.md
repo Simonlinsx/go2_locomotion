@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 align="center">Unitree GO2 GYM --YuSongmin</h1>
+  <h1 align="center">Unitree GO2 GYM</h1>
   <p align="center">
     <a href="README.md">🌎 English</a> | <span>🇨🇳 中文</span>
   </p>
